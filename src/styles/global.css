@@ -1,0 +1,32 @@
+
+
+:root {
+  --primary-glow: #ff007f;     
+  --secondary-glow: #00f0ff;   
+  --accent-glow: #ffaa00;      
+  --background-color: #0d0a1a;  
+  --card-background: rgba(255, 255, 255, 0.04); 
+  --text-main: #ffffff;
+  --text-muted: #cbd5e1;
+  --border-radius: 24px;      
+  --transition-speed: 0.3s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+}
+
+body {
+  
+  background: 
+    radial-gradient(circle at 10% 20%, rgba(255, 0, 127, 0.15), transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(0, 240, 255, 0.15), transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(255, 170, 0, 0.08), transparent 50%),
+    #0d0a1a;
+  color: var(--text-main);
+  min-height: 100vh;
+  padding: 60px 20px;
+}

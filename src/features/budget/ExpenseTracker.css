@@ -1,0 +1,167 @@
+
+.expense-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stats-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.expense-container .stat-card.balance {
+  background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 240, 255, 0.2));
+  background-color: #1a152c ; 
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 240, 255, 0.15);
+}
+
+.expense-container .stat-card.balance span {
+  color: #ffaa00; 
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: inline-block;
+}
+
+.expense-container .stat-card.balance h3 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-top: 5px;
+}
+
+.stat-split {
+  display: flex;
+  gap: 12px;
+}
+
+.stat-split .stat-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.03);
+  background-color: rgba(26, 21, 44, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.stat-card.inc span { color: #00ffaa; font-weight: 700; }
+.stat-card.inc p { color: #00ffaa; font-weight: 800; font-size: 1.3rem; }
+
+.stat-card.exp span { color: #ff3366; font-weight: 700; }
+.stat-card.exp p { color: #ff3366; font-weight: 800; font-size: 1.3rem; }
+
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.expense-input, .expense-select {
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  background-color: rgba(26, 21, 44, 0.5);
+  border-radius: 14px;
+  font-size: 0.95rem;
+  color: #ffffff;
+  outline: none;
+}
+
+.expense-select option {
+  background-color: #0d0a1a; 
+  color: #ffffff;
+}
+
+.input-group {
+  display: flex;
+  gap: 12px;
+}
+
+.amount-field { flex: 2; }
+.expense-select { flex: 1; }
+
+
+.expense-container button.expense-btn,
+.expense-btn {
+  background: linear-gradient(90deg, #ff007f, #ffaa00); 
+  color: white;
+  border: none ;
+  padding: 14px ;
+  border-radius: 14px ;
+  font-weight: 700 ;
+  font-size: 1rem ;
+  cursor: pointer;
+  width: 100% ;
+}
+
+
+.transaction-history h4 {
+  font-size: 1.1rem;
+  color: #ffffff ;
+  font-weight: 700;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+
+.history-list .history-item {
+  display: flex ;
+  justify-content: space-between ;
+  align-items: center ;
+  padding: 14px 18px ;
+  background: rgba(26, 21, 44, 0.85) ; 
+  background-color: #1a152c ; 
+  border: 1px solid rgba(255, 255, 255, 0.08) ;
+  border-radius: 14px ;
+}
+
+.history-list .history-item span {
+  color: #f8fafc ; 
+  font-weight: 600 ;
+}
+
+.history-list .history-item.income { border-left: 5px solid #00ffaa ; }
+.history-list .history-item.expense { border-left: 5px solid #ff3366 ; }
+
+.history-list .history-item.income .history-right span { color: #00ffaa ; }
+.history-list .history-item.expense .history-right span { color: #ff3366 ; }
+
+.history-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+.history-item button,
+.history-item button.history-del-btn,
+.history-del-btn {
+  background: transparent ;
+  background-color: transparent ;
+  border: none ;
+  color: #94a3b8 ;
+  cursor: pointer;
+  padding: 0 ;
+  margin: 0 ;
+  width: auto ;
+  height: auto ;
+  font-size: 1.2rem ;
+  box-shadow: none ;
+}
+
+.history-item button:hover {
+  color: #ff3366;
+}
